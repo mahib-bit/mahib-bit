@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:060a09,50:142b27,100:e2a83e&height=200&section=header&text=Mahib&fontSize=52&fontColor=fef08a&fontAlignY=38&desc=Computer%20Science%20Student%20%E2%80%A2%20Full%20Stack%20Developer&descAlignY=58&descSize=16&descColor=e2a83e&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:060a09,50:142b27,100:e2a83e&height=210&section=header&text=Mahib&fontSize=54&fontColor=fef08a&fontAlignY=36&desc=%E2%9C%A6%20Computer%20Science%20Student%20%E2%80%A2%20Full%20Stack%20Web%20Developer%20%E2%80%A2%20Lifelong%20Learner%20%E2%9C%A6&descAlignY=58&descSize=14&descColor=e2a83e&animation=fadeIn" />
 
 </div>
 
@@ -12,15 +12,7 @@
 &nbsp;
 [![Discord](https://img.shields.io/badge/◈%20Discord-0a1412?style=for-the-badge&logo=discord&logoColor=e2a83e)](https://discord.com/users/mahib0740)
 &nbsp;
-[![GitHub](https://img.shields.io/badge/◈%20GitHub-0a1412?style=for-the-badge&logo=github&logoColor=e2a83e)](https://github.com/mahib-bit)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com/?font=Cinzel+Decorative&weight=700&size=22&duration=3000&pause=1000&color=e2a83e&center=true&vCenter=true&width=700&lines=%E2%9C%A6+Computer+Science+Student+%E2%9C%A6;%E2%9C%A6+Full+Stack+Web+Developer+%E2%9C%A6;%E2%9C%A6+Lifelong+Learner+%E2%9C%A6"/>
+[![LinkedIn](https://img.shields.io/badge/◈%20LinkedIn-0a1412?style=for-the-badge&logo=linkedin&logoColor=e2a83e)](https://www.linkedin.com/in/sadman-mahib/)
 
 </div>
 
@@ -81,7 +73,19 @@
 
 ---
 
+## GitHub Analytics
+
 <div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mahib-bit&show_icons=true&bg_color=0a1412&title_color=e2a83e&text_color=d6d0c4&icon_color=e2a83e&border_color=1d2c29" alt="GitHub Stats" />
+&nbsp;
+<img height="165" src="https://streak-stats.demolab.com?user=mahib-bit&background=0a1412&border=1d2c29&stroke=1d2c29&ring=e2a83e&fire=fef08a&currStreakNum=fef08a&sideNums=d6d0c4&currStreakLabel=e2a83e&sideLabels=e2a83e&dates=7a8580" alt="GitHub Streak" />
+
+<br/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahib-bit&layout=compact&bg_color=0a1412&title_color=e2a83e&text_color=d6d0c4&border_color=1d2c29" alt="Top Languages" />
+
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=mahib-bit&color=142b27&style=for-the-badge&label=PROFILE+VISITS" alt="Profile Views" />
 
