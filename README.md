@@ -77,13 +77,13 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mahib-bit&show_icons=true&bg_color=0a1412&title_color=e2a83e&text_color=d6d0c4&icon_color=e2a83e&border_color=1d2c29" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=mahib-bit&show_icons=true&bg_color=0a1412&title_color=e2a83e&text_color=d6d0c4&icon_color=e2a83e&border_color=1d2c29" alt="GitHub Stats" />
 &nbsp;
 <img height="165" src="https://streak-stats.demolab.com?user=mahib-bit&background=0a1412&border=1d2c29&stroke=1d2c29&ring=e2a83e&fire=fef08a&currStreakNum=fef08a&sideNums=d6d0c4&currStreakLabel=e2a83e&sideLabels=e2a83e&dates=7a8580" alt="GitHub Streak" />
 
 <br/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahib-bit&layout=compact&bg_color=0a1412&title_color=e2a83e&text_color=d6d0c4&border_color=1d2c29" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=mahib-bit&layout=compact&bg_color=0a1412&title_color=e2a83e&text_color=d6d0c4&border_color=1d2c29" alt="Top Languages" />
 
 <br/><br/>
 
