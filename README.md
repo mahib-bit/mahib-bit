@@ -57,6 +57,9 @@
 <p>
 <img src="https://img.shields.io/badge/Node.js-1a0505?style=for-the-badge&logo=nodedotjs&logoColor=C6A85A"/>
 <img src="https://img.shields.io/badge/Express.js-1a0505?style=for-the-badge&logo=express&logoColor=C6A85A"/>
+<img src="https://img.shields.io/badge/PostgreSQL-1a0505?style=for-the-badge&logo=postgresql&logoColor=C6A85A"/>
+<img src="https://img.shields.io/badge/Neon_DB-1a0505?style=for-the-badge&logo=neon&logoColor=C6A85A"/>
+<img src="https://img.shields.io/badge/Drizzle-1a0505?style=for-the-badge&logo=drizzle&logoColor=C6A85A"/>
 <img src="https://img.shields.io/badge/MongoDB-1a0505?style=for-the-badge&logo=mongodb&logoColor=C6A85A"/>
 <img src="https://img.shields.io/badge/Firebase-1a0505?style=for-the-badge&logo=firebase&logoColor=C6A85A"/>
 </p>
@@ -66,6 +69,7 @@
 <p>
 <img src="https://img.shields.io/badge/Vercel-1a0505?style=for-the-badge&logo=vercel&logoColor=C6A85A"/>
 <img src="https://img.shields.io/badge/Netlify-1a0505?style=for-the-badge&logo=netlify&logoColor=C6A85A"/>
+<img src="https://img.shields.io/badge/Postman-1a0505?style=for-the-badge&logo=postman&logoColor=C6A85A"/>
 <img src="https://img.shields.io/badge/VS%20Code-1a0505?style=for-the-badge&logo=visual-studio-code&logoColor=C6A85A"/>
 <img src="https://img.shields.io/badge/Git-1a0505?style=for-the-badge&logo=git&logoColor=C6A85A"/>
 <img src="https://img.shields.io/badge/GitHub-1a0505?style=for-the-badge&logo=github&logoColor=C6A85A"/>
